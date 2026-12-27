@@ -1,0 +1,9 @@
+name: Wunsch / Feature request
+description: Was soll IPTV A+ können? / What should IPTV A+ do?
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Was möchtest du tun? / What do you want to do?
+    validations:
+      required: true
